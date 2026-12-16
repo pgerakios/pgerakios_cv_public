@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prodromos Gerakios - CV</title>
-  <meta name="description" content="Senior Software Engineer at Google - CV and Resume">
+  <title>Prodromos Gerakios, PhD - CV</title>
+  <meta name="description" content="Prodromos Gerakios, PhD — Senior Software Engineer at Google DeepMind (Zurich) | Agentic AI, Verifiable Systems &amp; Real-Time ML">
   <meta name="author" content="Prodromos Gerakios">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,6 +39,9 @@
       font-weight: 600;
       margin: 0;
     }
+    .header-bar h1::after {
+      display: none;
+    }
     .download-btn {
       display: inline-flex;
       align-items: center;
@@ -55,6 +58,7 @@
     .download-btn:hover {
       background: #0284c7;
       transform: translateY(-2px);
+      color: white;
     }
     .download-btn svg {
       width: 18px;
@@ -110,7 +114,7 @@
   --highlight: #fef3c7;
 }
 
-}
+
 
 * {
   box-sizing: border-box;
@@ -412,12 +416,13 @@ ul, ol, table {
     print-color-adjust: exact;
   }
 }
+
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header-bar">
-      <h1>Prodromos Gerakios</h1>
+      <h1>Prodromos Gerakios, PhD</h1>
       <a href="CV_pgerakios.pdf" class="download-btn" download>
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -426,7 +431,7 @@ ul, ol, table {
       </a>
     </div>
     <div class="cv-content">
-<h1 id="prodromos-gerakios">Prodromos Gerakios</h1>
+<h1 id="prodromos-gerakios-phd">Prodromos Gerakios, PhD</h1>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -454,161 +459,265 @@ href="https://github.com/pgerakios">pgerakios</a></td>
 </table>
 <hr />
 <h2 id="summary">Summary</h2>
-<p>Senior Software Engineer with over 15 years of experience
-specializing in high-scale distributed systems, secure cloud
-infrastructure, and AI/ML applications. Proven success in delivering
-mission-critical systems across Search, Financial Services, and Contact
-Center AI, consistently achieving over <strong>99.99% uptime</strong>.
-Deep expertise in architecting real-time fraud detection systems
-handling over <strong>1,000 QPS</strong> with <strong>sub-20ms
-latency</strong> and driving infrastructure optimizations that have
-saved over <strong>30%</strong> in resource consumption. A track record
-of leading complex, cross-functional projects that have resulted in
-<strong>8x</strong> improvements in development velocity.</p>
+<p>Senior Software Engineer at <strong>Google DeepMind (Zurich)</strong>
+with <strong>15+ years</strong> of experience, a <strong>PhD in Computer
+Science</strong> (Programming Languages, Static Type Systems &amp;
+Concurrency), and the <strong>University of Edinburgh Class Medal (1st
+in class)</strong>. Combines compiler and static-safety rigor with
+large-scale AI systems engineering to architect
+<strong>trajectory-to-program synthesis and LLM caching engines,
+autonomous program-repair and codebase invariant-mining harnesses,
+deterministic spec-to-code DSLs, cross-platform UI-actuation harnesses,
+and vision-LLM state-verification oracles</strong>. Currently building
+multi-surface agentic workflows and verification-driven coding agents
+for the <strong>Gemini</strong> app, delivering <strong>70% lower LLM
+token usage</strong> (adopted <strong>Google-wide</strong> across core
+testing and verification infrastructure), <strong>150 automated bug
+fixes/day</strong>, <strong>4× lower LLM operational cost</strong>,
+<strong>125× higher inference reliability</strong> (<strong>~2% to
+0.016%</strong> error rate), <strong>8× faster workflow
+authoring</strong>, and <strong>sub-20ms, 1,000+ QPS</strong> real-time
+ML inference at <strong>99.99% uptime</strong>. Author of <strong>15
+peer-reviewed publications</strong> (<strong>OOPSLA, GPCE, TLDI, PLOS,
+SCP</strong>).</p>
 <hr />
 <h2 id="key-achievements">Key Achievements</h2>
 <ul>
-<li>Architected a real-time fraud prediction system processing
-<strong>1,000+ QPS</strong> at a <strong>sub-20ms latency</strong>,
-which contributed to a significant reduction in fraudulent transactions
-for major financial institutions..</li>
-<li>Led the re-architecture of Google Search’s batch data processing
-pipelines, achieving a <strong>30% reduction in cloud costs</strong>
-(GCU/RAM), saving the equivalent of <strong>1.5 employee
-salaries</strong> annually. Secured the PII of large enterprise
-customers by leading the VPC-SC security implementation for 10+ services
-on Google’s Contact Center AI Platform..</li>
-<li>Optimized a distributed scheduling algorithm at Workday, resulting
-in an <strong>80% improvement</strong> in job execution time and a
-<strong>5x increase</strong> in throughput.</li>
-<li>Accelerated test automation development by <strong>8x</strong> by
-creating a DSL and AI-based code generation framework, reducing manual
-QA effort by over <strong>70%</strong>.</li>
-<li>Published <strong>15 peer-reviewed papers</strong> in top-tier
-conferences and journals, including OOPSLA and Science of Computer
-Programming.</li>
+<li><strong>Neurosymbolic Agentic Systems &amp; Program Synthesis
+(Google DeepMind):</strong> Cut LLM token usage <strong>70%</strong> via
+deterministic trajectory-to-program synthesis (<strong>adopted
+Google-wide</strong> across core testing and verification
+infrastructure), automated <strong>150 bug fixes/day</strong> with
+red/green agentic repair and whole-codebase invariant mining,
+consolidated cross-platform UI-actuation harnesses (<strong>4× lower LLM
+cost</strong> with vision-LLM verifiers), and cut inference errors
+<strong>125×</strong> (<strong>~2% to 0.016%</strong>).</li>
+<li><strong>Deterministic Spec-to-Code DSL &amp; Instruction-Following
+Visual AI Agents (Google Applied AI):</strong> Directed <strong>4
+engineers</strong> designing a domain-specific language (DSL) and
+deterministic spec-to-code synthesis framework (<strong>8× faster
+workflow authoring</strong> across <strong>20+ developers</strong>,
+eliminating <strong>&gt;70%</strong> of manual validation effort across
+<strong>50+</strong> complex multi-surface workflows) and an
+instruction-following Visual AI navigation and interface-crawling agent,
+alongside <strong>sub-500ms</strong> bidirectional voice-AI fraud and
+authentication streams.</li>
+<li><strong>Sub-20ms Real-Time ML Inference &amp; Active MemCache
+(Google Applied AI):</strong> Architected a <strong>1,000+ QPS,
+sub-20ms</strong> real-time fraud prediction engine for
+<strong>3</strong> major card providers and pioneered custom <em>Active
+MemCache</em> aggregation trees (<strong>40% faster feature
+aggregation</strong>, <strong>60% fewer retrieval
+bottlenecks</strong>).</li>
+<li><strong>Web-Scale Semantic Entity Resolution (Google
+Search):</strong> Improved sensitive-entity alias precision by
+<strong>15%</strong> across <strong>1 billion+</strong> daily Google
+Search queries (powering Search, Assistant, and YouTube knowledge
+panels) while cutting batch pipeline <strong>compute and memory</strong>
+consumption by <strong>30%</strong>.</li>
+<li><strong>Distributed Cloud Scheduling &amp; Programming Languages
+Research:</strong> Accelerated distributed job execution by
+<strong>80%</strong> (<strong>5× throughput</strong> across
+<strong>1,000+ tenants</strong> at <strong>99.99% uptime</strong>) at
+Workday; earned a <strong>PhD in Computer Science (Static Type Systems
+&amp; Concurrency)</strong> with <strong>15 peer-reviewed
+publications</strong> (<strong>OOPSLA, GPCE, TLDI, PLOS, SCP</strong>)
+and the <strong>University of Edinburgh Class Medal (1st in
+class)</strong>.</li>
 </ul>
 <hr />
 <h2 id="work-experience">Work Experience</h2>
-<h3 id="senior-software-engineer">Senior Software Engineer</h3>
-<p><strong>Google, Zurich, Switzerland</strong> <em>July 2018 –
-Present</em></p>
+<h3
+id="senior-software-engineer-cross-platform-agentic-workflows-gemini-app">Senior
+Software Engineer — Cross-Platform Agentic Workflows (Gemini App)</h3>
+<p><strong>Google DeepMind, Zurich, Switzerland</strong> <em>January
+2026 – Present</em></p>
 <ul>
-<li>Directed a team of <strong>4 engineers</strong> to build a
-deterministic test code generation framework, accelerating test
-development time by <strong>8x</strong> for <strong>20+
-developers</strong>.</li>
-<li>Engineered a real-time voice authentication integration with
-<strong>sub-500ms latency</strong>, managing bidirectional voice streams
-across <strong>5</strong> internal and external stakeholder teams.</li>
-<li>Secured sensitive platform resources by implementing VPC Service
-Controls for <strong>10+ services</strong>, ensuring <strong>100%
-security compliance</strong> for enterprise customers.</li>
-<li>Enabled instant transaction assessments for <strong>3</strong> major
-card providers by engineering a real-time fraud prediction service with
-<strong>sub-20ms latency</strong> and <strong>1,000 QPS</strong>.</li>
-<li>Improved feature aggregation speed by <strong>40%</strong> and
-reduced data retrieval bottlenecks by <strong>60%</strong> by pioneering
-an “Active MemCache” architecture.</li>
-<li>Achieved a <strong>30% reduction</strong> in GCU/RAM consumption by
-optimizing batch pipelines for knowledge panel systems.</li>
-<li>Improved sensitive entity alias precision by <strong>15%</strong>,
-impacting over <strong>1 billion</strong> Google Search queries
-daily.</li>
+<li>Consolidated AI-driven UI-actuation and agent execution harnesses
+across Web, iOS, macOS, and Android, cutting LLM operational costs by
+<strong>4×</strong> and eliminating redundant platform builds.</li>
+<li>Cut LLM token consumption by <strong>70%</strong> via an agentic
+caching engine that synthesizes <strong>deterministic programs</strong>
+from arbitrary trajectories, adopted <strong>Google-wide</strong> across
+core testing and verification infrastructure.</li>
+<li>Automated <strong>150 bug fixes/day</strong> by building an
+<strong>agentic program-repair harness</strong> executing structured
+bug-fixing workflows gated by deterministic <strong>red/green test
+verification</strong>.</li>
+<li>Designed an <strong>agentic bug-mining</strong> system that uncovers
+unseen UI and query-flow defects through exploratory execution,
+reproduces rare failure conditions, and infers hypotheses and
+<strong>code invariants</strong> from source code for
+<strong>whole-codebase property checking</strong>.</li>
+<li>Engineered core Generative AI actuation and verification primitives
+for the Gemini app, pairing <strong>pluggable LLM planner
+interfaces</strong> and <strong>Gemini-driven browser controls</strong>
+with a <strong>vision-LLM value-extraction pipeline</strong> for
+autonomous visual state validation.</li>
+<li>Reduced service error rates by <strong>125×</strong> (from
+<strong>~2% to 0.016%</strong>) by architecting a
+<strong>3-stage</strong> inference availability system combining quota
+modeling, smart multi-model routing, and dynamic failover with jittered
+back-offs.</li>
+<li>Accelerated incident root-cause analysis <strong>from hours to
+minutes</strong> by building a high-observability cloud inference proxy
+with structured logging and distributed tracing, supported by atomic
+blue/green OIDC release verification and enterprise mobile proxy
+bridges.</li>
 </ul>
-<p><strong>Technologies:</strong> Golang, Java, C++, GCP (GKE, BigQuery,
-Dataflow, Spanner, Vertex AI), Borg, MLOps, Kubeflow, gRPC, VPC-SC,
-Terraform</p>
+<p><strong>Technologies:</strong> Generative AI (Gemini),
+Trajectory-to-Program Synthesis &amp; LLM Caching, Agentic Program
+Repair (Red/Green Verification), Invariant Inference &amp; Property
+Checking, Vision-LLMs, Pluggable LLM Planners, Multi-Model Routing,
+Browser &amp; UI Actuation, GCP (Cloud Run), Distributed Tracing,
+Terraform, CI/CD</p>
+<h3 id="senior-software-engineer">Senior Software Engineer</h3>
+<p><strong>Google, Zurich, Switzerland</strong> <em>July 2018 – December
+2025</em></p>
+<h4
+id="applied-ai-contact-center-ai-platform-november-2022-december-2025">Applied
+AI — Contact Center AI Platform (November 2022 – December 2025)</h4>
+<ul>
+<li>Accelerated workflow authoring velocity by <strong>8×</strong> for
+<strong>20+ developers</strong> and eliminated <strong>&gt;70%</strong>
+of manual validation effort across <strong>50+</strong> complex
+multi-surface interfaces by directing <strong>4 engineers</strong> to
+design a domain-specific language (DSL) and deterministic spec-to-code
+synthesis framework from semi-structured natural-language
+specifications.</li>
+<li>Built an instruction-following <strong>Visual AI</strong> navigation
+and interface-crawling agent capable of autonomously traversing
+arbitrary visual interfaces from natural-language prompts.</li>
+<li>Delivered V0 real-time bidirectional voice-AI authentication and
+fraud detection at <strong>sub-500ms latency</strong> across
+<strong>5</strong> internal and external stakeholder teams (Pindrop,
+Twilio, Telnyx, Ujet), while establishing private-network cloud
+perimeter controls across <strong>10+ platform services</strong>.</li>
+</ul>
+<p><strong>Technologies:</strong> Golang, Java, Deterministic DSLs,
+Visual AI Agents, Real-Time Voice Streaming (RTP, SIP), GCP (GKE,
+Kubernetes), gRPC, Terraform</p>
+<h4
+id="applied-ai-financial-services-real-time-ml-january-2021-november-2022">Applied
+AI — Financial Services Real-Time ML (January 2021 – November 2022)</h4>
+<ul>
+<li>Enabled instant card-transaction risk scoring for <strong>3</strong>
+major financial institutions by architecting and shipping a real-time ML
+fraud prediction engine serving <strong>1,000+ QPS</strong> at
+<strong>sub-20ms latency</strong>.</li>
+<li>Accelerated feature aggregation by <strong>40%</strong> and reduced
+data retrieval bottlenecks by <strong>60%</strong> by pioneering an
+<em>Active MemCache</em> serving architecture with custom in-memory
+aggregation trees co-locating data and computation.</li>
+<li>Improved production serving reliability by <strong>25%</strong> by
+productionizing the <em>Active Feature Cache</em> and Cloud Spanner
+feature-store integrations, building <strong>3</strong> Dataflow
+observability dashboards, and hardening GKE runtime nodes.</li>
+</ul>
+<p><strong>Technologies:</strong> Golang, Real-Time ML Inference, Vertex
+AI, Kubeflow, MLOps, In-Memory Caching, Cloud Spanner, BigQuery,
+Dataflow, GKE, Borg, gRPC</p>
+<h4
+id="google-search-knowledge-graph-semantic-entity-resolution-software-engineer-july-2018-december-2020">Google
+Search — Knowledge Graph &amp; Semantic Entity Resolution (Software
+Engineer, July 2018 – December 2020)</h4>
+<ul>
+<li>Improved sensitive-entity alias precision by <strong>15%</strong>
+across <strong>1 billion+</strong> daily Google Search queries
+(impacting Search, Assistant, and YouTube knowledge panels) by enhancing
+semantic query interpretation, entity-enrichment models, annotator
+smearing, and chain entity-name propagation.</li>
+<li>Reduced batch pipeline <strong>compute and memory</strong>
+consumption by <strong>30%</strong> and achieved substantial alpha
+name-table storage savings by re-architecting distributed C++/Flume
+graph-enrichment workflows.</li>
+</ul>
+<p><strong>Technologies:</strong> C++, Knowledge Graph, Information
+Retrieval, Natural Language Understanding, Flume, Borg, Protobuf,
+SSTables</p>
 <h3 id="software-development-engineer-iii">Software Development Engineer
 III</h3>
 <p><strong>Workday, Dublin, Ireland</strong> <em>May 2016 – June
 2018</em></p>
 <ul>
-<li>Improved job execution time by <strong>80%</strong> and increased
-throughput by <strong>5x</strong> by redesigning a distributed
-scheduling algorithm for the Cloud Master service, enabling faster
-processing for over <strong>1,000 tenants</strong>.</li>
-<li>Ensured <strong>100% continuous availability</strong> for a
-scheduler handling <strong>10,000+</strong> daily jobs by engineering a
-worker pool draining mechanism for Zero-Downtime-Deployment.</li>
-<li>Maintained <strong>99.99% uptime</strong> by owning the complete
-monitoring, alerting, and build pipeline for the core job scheduler,
-serving over <strong>200</strong> internal developers.</li>
+<li>Improved distributed job execution time by <strong>80%</strong> and
+increased scheduling throughput by <strong>5×</strong> across
+<strong>1,000+ enterprise tenants</strong> by redesigning the Cloud
+Master distributed scheduling algorithm.</li>
+<li>Achieved <strong>100% continuous availability</strong> across
+<strong>10,000+</strong> daily jobs by engineering a stateful
+worker-pool draining mechanism for Zero-Downtime Deployment (ZDT).</li>
+<li>Sustained <strong>99.99% production uptime</strong> by owning
+end-to-end monitoring, alerting, and CI/CD pipelines serving
+<strong>200+</strong> internal developers.</li>
 </ul>
-<p><strong>Technologies:</strong> Scala, Akka (clustering, remoting),
-Zookeeper, Kafka, Java 8, Spring, Hibernate, MySQL</p>
+<p><strong>Technologies:</strong> Scala, Akka (Clustering, Remoting,
+Actors), Java 8, Kafka, Zookeeper, Spring, Hibernate, MySQL, Docker</p>
 <h3 id="software-engineer">Software Engineer</h3>
-<p><strong>Advantage Financial Systems, Dublin, Ireland</strong>
-<em>June 2015 – April 2016</em></p>
+<p><strong>Advantage Financial Systems, Athens, Greece</strong> <em>June
+2015 – April 2016</em></p>
 <ul>
-<li>Developed a full-stack Banking-as-a-Service (BaaS) platform for
-<strong>2</strong> UK banks, securely handling over <strong>10,000
-customer accounts</strong> and a portfolio over <strong>£5
-million</strong>.</li>
-<li>Engineered <strong>4</strong> core banking modules for security and
-encryption, reducing transaction fraud risk by over
-<strong>20%</strong>.</li>
+<li>Delivered the full-stack <em>Agiliti</em> Banking-as-a-Service
+(SaaS) platform (in partnership with Fiserv) for <strong>2</strong> UK
+banks, securely serving <strong>10,000+ customer accounts</strong> and a
+<strong>£5M+</strong> portfolio.</li>
+<li>Reduced transaction fraud risk by <strong>&gt;20%</strong> by
+engineering <strong>4</strong> core banking security and encryption
+modules.</li>
 </ul>
-<p><strong>Technologies:</strong> JEE7, Java 7, AngularJS, PostgreSQL,
-WildFly, Infinispan</p>
+<p><strong>Technologies:</strong> Java 7 (JEE7), AngularJS, PostgreSQL,
+WildFly, Infinispan, Hibernate</p>
 <h3 id="software-engineer-1">Software Engineer</h3>
 <p><strong>Cognity, Athens, Greece</strong> <em>March 2014 – February
 2015</em></p>
 <ul>
-<li>Built high-traffic e-commerce platforms for <strong>2</strong> major
-telecom providers supporting over <strong>1 million</strong> daily page
-views.</li>
-<li>Increased checkout conversions by <strong>5%</strong> by integrating
-<strong>3</strong> new payment gateways.</li>
+<li>Built high-traffic Oracle ATG e-commerce platforms for
+<strong>2</strong> major telecom and retail providers (Cosmote Romania,
+Germanos) supporting <strong>1M+</strong> daily page views, and
+increased checkout conversions by <strong>5%</strong> across
+<strong>3</strong> payment gateway integrations.</li>
 </ul>
-<p><strong>Technologies:</strong> JEE6, Oracle ATG, WebLogic, Oracle
-11</p>
-<h3 id="senior-researcher">Senior Researcher</h3>
-<p><strong>University of Athens (MorphPL Project), Athens,
+<p><strong>Technologies:</strong> Java (JEE6), Oracle ATG, WebLogic,
+Oracle 11</p>
+<h3 id="senior-researcher-compilers-metaprogramming">Senior Researcher —
+Compilers &amp; Metaprogramming</h3>
+<p><strong>University of Athens (MorphPL Project, PLAST Lab), Athens,
 Greece</strong> <em>December 2012 – March 2014</em></p>
 <ul>
-<li>Developed <strong>2</strong> novel Java compilers (MorphJ, DelphJ),
-with findings published at <strong>3</strong> top-tier international
-conferences (OOPSLA, GPCE).</li>
+<li>Designed <strong>2</strong> metaprogramming Java compilers
+(<em>MorphJ</em> for compile-time reflection; <em>DelphJ</em> for
+type-safe delegation), publishing <strong>3</strong> peer-reviewed
+papers (including <strong>OOPSLA</strong> and <strong>GPCE</strong>) and
+co-advising <strong>3</strong> PhD students over <strong>2
+years</strong> at the PLAST Lab.</li>
 </ul>
-<p><strong>Technologies:</strong> Java, Compilers, Metaprogramming</p>
-<h3 id="software-engineer-2">Software Engineer</h3>
-<p><strong>GRNET (Greek Research Network), Athens, Greece</strong>
-<em>May 2012 – December 2012</em></p>
+<p><strong>Technologies:</strong> Compilers, Static Type Systems,
+Metaprogramming, Compile-Time Reflection, Java</p>
+<h3 id="earlier-engineering-roles">Earlier Engineering Roles</h3>
+<p><strong>GRNET (Greek Research Network) &amp; Hellenic Army CSC,
+Athens, Greece</strong> <em>November 2006 – December 2012</em></p>
 <ul>
-<li>Architected the “Aquarium” billing backend for the Okeanos Cloud
-IaaS, processing usage data for <strong>500+ cloud projects</strong> and
-generating over <strong>€100k</strong> in annual revenue.</li>
+<li><strong>Software Engineer, GRNET</strong> (<em>May 2012 – Dec 2012 —
+Okeanos Cloud IaaS</em>): Architected the <em>Aquarium</em> usage and
+billing engine across <strong>500+ cloud projects</strong>
+(<strong>€100k+</strong> annual revenue) using Python, Scala, Akka,
+MongoDB, and RabbitMQ.</li>
+<li><strong>Software Engineer, Hellenic Army CSC</strong> (<em>Sep 2011
+– May 2012, obligatory service</em>): Built an HR system for
+<strong>500+ personnel</strong> over a <strong>9-month</strong> term,
+reducing record-keeping errors by <strong>15%</strong> (Java, JBoss,
+Oracle).</li>
+<li><strong>Software Engineer, GRNET</strong> (<em>Nov 2006 – May 2009 —
+European Grid &amp; Network Research</em>): Delivered C++/Java real-time
+distributed instrumentation web services for <strong>2</strong> European
+research projects (<strong>GridCC</strong>,
+<strong>GEANT/PerfSONAR</strong>) across <strong>50+ European research
+institutions</strong>.</li>
 </ul>
-<p><strong>Technologies:</strong> Python, Scala, Akka, MongoDB,
-RabbitMQ</p>
-<h3 id="software-engineer-3">Software Engineer</h3>
-<p><strong>Hellenic Army, Computer Support Center, Athens,
-Greece</strong> <em>September 2011 – May 2012</em></p>
-<ul>
-<li>Reduced record-keeping errors by <strong>15%</strong> by developing
-a Human Resources application for <strong>500+ personnel</strong> during
-obligatory <strong>9-month</strong> service.</li>
-</ul>
-<p><strong>Technologies:</strong> Java, Swing, JBoss, Oracle</p>
-<h3 id="software-engineer-4">Software Engineer</h3>
-<p><strong>GRNET (Greek Research Network), Athens, Greece</strong>
-<em>November 2006 – May 2009</em></p>
-<ul>
-<li>Contributed to <strong>2</strong> European research projects
-(GridCC, Geant/PerfSONAR) used by over <strong>50 research
-institutions</strong> across Europe.</li>
-</ul>
-<p><strong>Technologies:</strong> Java, C++, JSP, Tomcat</p>
 <hr />
 <h2 id="technical-skills">Technical Skills</h2>
-<h3 id="expert-5-years-of-production-experience">Expert (5+ years of
-production experience)</h3>
+<h3 id="expert">Expert</h3>
 <table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
 <thead>
 <tr>
 <th style="text-align: left;">Category</th>
@@ -617,28 +726,39 @@ production experience)</h3>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Languages</strong></td>
-<td style="text-align: left;">Java, Golang, C++, Python, Scala</td>
+<td style="text-align: left;"><strong>Agentic AI &amp; LLM
+Systems</strong></td>
+<td style="text-align: left;">LLM Agent Harnesses &amp; Orchestration,
+Trajectory-to-Program Synthesis &amp; Semantic Caching, Agentic Program
+Repair (Red/Green Verification), Exploratory Bug Mining &amp; Invariant
+Inference, Pluggable Planners, Gemini Browser &amp; UI Actuation,
+Vision-LLM State-Verification Oracles &amp; AI Evals, Multi-Model
+Routing &amp; Failover, Deterministic Spec-to-Code DSLs</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Cloud &amp;
-Platforms</strong></td>
-<td style="text-align: left;">Google Cloud Platform (GCP), Kubernetes,
-Borg, Docker</td>
+<td style="text-align: left;"><strong>Real-Time ML &amp; Data
+Systems</strong></td>
+<td style="text-align: left;">Sub-20ms Real-Time ML Inference, Active
+In-Memory Caching &amp; Feature Aggregation, Semantic Entity Resolution,
+Knowledge Graphs, Vertex AI, Kubeflow, MLOps</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Architecture</strong></td>
-<td style="text-align: left;">Distributed Systems, Microservices,
-Event-Driven Architecture, API Design</td>
+<td style="text-align: left;"><strong>Languages &amp;
+Compilers</strong></td>
+<td style="text-align: left;">Python, Golang, C++, Java, Scala,
+Domain-Specific Languages (DSLs), Compilers, Static Type &amp; Effect
+Systems, Whole-Codebase Property Checking</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Databases</strong></td>
-<td style="text-align: left;">BigQuery, PostgreSQL, MySQL</td>
+<td style="text-align: left;"><strong>Distributed Systems &amp;
+Cloud</strong></td>
+<td style="text-align: left;">Low-Latency High-QPS Serving, Distributed
+Scheduling, Observable Cloud Proxies, GCP (Cloud Run, GKE, BigQuery,
+Dataflow, Cloud Spanner), Borg, gRPC</td>
 </tr>
 </tbody>
 </table>
-<h3 id="proficient-2-5-years-of-experience">Proficient (2-5 years of
-experience)</h3>
+<h3 id="proficient">Proficient</h3>
 <table>
 <thead>
 <tr>
@@ -648,25 +768,22 @@ experience)</h3>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Infrastructure</strong></td>
-<td style="text-align: left;">Terraform, Jenkins, GKE, Istio</td>
+<td style="text-align: left;"><strong>Cloud Infrastructure &amp;
+Delivery</strong></td>
+<td style="text-align: left;">Kubernetes, Docker, Terraform,
+Zero-Downtime Deployment, Distributed Tracing, OIDC Release
+Verification, CI/CD</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Messaging</strong></td>
-<td style="text-align: left;">Kafka, RabbitMQ, gRPC</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>ML/AI</strong></td>
-<td style="text-align: left;">MLOps, Kubeflow, Vertex AI</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Databases</strong></td>
-<td style="text-align: left;">Cloud Spanner, MongoDB</td>
+<td style="text-align: left;"><strong>Streaming, Messaging &amp;
+Storage</strong></td>
+<td style="text-align: left;">Real-Time Voice Streams (RTP, SIP), Kafka,
+Zookeeper, RabbitMQ, Flume, Protobuf, SSTables, PostgreSQL, MySQL,
+MongoDB</td>
 </tr>
 </tbody>
 </table>
-<h3 id="familiar-1-2-years-or-non-production-experience">Familiar (1-2
-years or non-production experience)</h3>
+<h3 id="familiar">Familiar</h3>
 <table>
 <thead>
 <tr>
@@ -676,43 +793,62 @@ years or non-production experience)</h3>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Languages</strong></td>
-<td style="text-align: left;">Kotlin, JavaScript</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Frameworks</strong></td>
-<td style="text-align: left;">Spring, Hibernate, Akka, AngularJS</td>
+<td style="text-align: left;"><strong>Additional Languages &amp;
+Frameworks</strong></td>
+<td style="text-align: left;">Kotlin, Groovy, JavaScript, Akka (Actors,
+Clustering), Spring, Hibernate, AngularJS</td>
 </tr>
 </tbody>
 </table>
 <hr />
 <h2 id="education">Education</h2>
 <h3 id="phd-in-computer-science">PhD in Computer Science</h3>
-<p><strong>National Technical University of Athens</strong> <em>2007 –
-2012</em> - Thesis: <em>Static Safety Guarantees for Concurrent
-Programming Languages</em> - Published <strong>10+ papers</strong> at
-top ACM conferences (OOPSLA, TLDI, PLOS).</p>
-<h3 id="international-mba">International MBA</h3>
-<p><strong>Athens University of Business and Economics</strong> <em>2005
-– 2006</em></p>
-<h3 id="ba-software-engineering-first-class-with-distinction">BA
-Software Engineering (First Class with Distinction)</h3>
-<p><strong>University of Edinburgh</strong> <em>2001 – 2005</em> -
-<strong>Class Medal</strong> (Ranked <strong>1st</strong> in class)
-&amp; <strong>British Computer Society Prize</strong>.</p>
+<p><strong>National Technical University of Athens</strong> <em>January
+2007 – September 2012</em></p>
+<ul>
+<li><strong>Thesis:</strong> <em>Static Safety Guarantees for Concurrent
+Programming Languages</em> — Designed the <em>Concurrent Cyclone</em>
+language and compiler with a flow-sensitive region- and lock-based type
+and effect system guaranteeing memory safety, race freedom, and deadlock
+freedom; published <strong>10+ papers</strong> during doctoral research
+(<strong>15 peer-reviewed publications</strong> total).</li>
+</ul>
+<h3 id="international-mba-e-business-specialization">International MBA
+(E-Business Specialization)</h3>
+<p><strong>Athens University of Business and Economics</strong>
+<em>August 2005 – November 2006</em></p>
+<h3 id="ba-hons-in-software-engineering-first-class-with-distinction">BA
+(Hons) in Software Engineering (First Class with Distinction)</h3>
+<p><strong>University of Edinburgh</strong> <em>September 2001 – June
+2005</em></p>
+<ul>
+<li><strong>University of Edinburgh Class Medal</strong> (Ranked
+<strong>1st</strong> in Software Engineering class of 2005, out of
+<strong>100+</strong> students), <strong>British Computer Society
+Prize</strong> (Best final-year project, <strong>50+</strong> entries),
+and <strong>Microsoft Prize</strong> (Decentralized P2P DHT file
+system).</li>
+</ul>
 <hr />
-<h2 id="selected-publications-15-total">Selected Publications (15
-total)</h2>
+<h2 id="selected-publications-15-peer-reviewed-total">Selected
+Publications (15 peer-reviewed total)</h2>
 <ul>
 <li><strong>Forsaking Inheritance: Supercharged Delegation in
-DelphJ</strong> — OOPSLA 2013</li>
+DelphJ</strong> — <em>OOPSLA 2013</em>, ACM, pp. 233–252</li>
 <li><strong>Static Safety Guarantees for a Low-level Multithreaded
-Language</strong> — Science of Computer Programming, 2014</li>
-<li><strong>A Type and Effect System for Deadlock Avoidance</strong> —
-TLDI 2011, ACM</li>
-<li><strong>Race-free and Memory-safe Multithreading in Cyclone</strong>
-— TLDI 2010, ACM</li>
-<li><strong>Foo: A minimal Modern OO Calculus</strong> — FTfJP 2015</li>
+Language with Regions</strong> — <em>Science of Computer
+Programming</em>, vol. 80(B), pp. 223–263, 2014</li>
+<li><strong>Reified Type Parameters using Java Annotations</strong> —
+<em>GPCE 2013</em>, ACM, pp. 61–64</li>
+<li><strong>A Type and Effect System for Deadlock Avoidance in Low-level
+Languages</strong> — <em>TLDI 2011</em>, ACM, pp. 15–28</li>
+<li><strong>Dynamic Deadlock Avoidance in Systems Code Using Statically
+Inferred Effects</strong> — <em>PLOS 2011</em>, ACM</li>
+<li><strong>Race-free and Memory-safe Multithreading: Design and
+Implementation in Cyclone</strong> — <em>TLDI 2010</em>, ACM,
+pp. 15–26</li>
+<li><strong>Foo: A Minimal Modern OO Calculus</strong> — <em>FTfJP
+2015</em>, Prague</li>
 </ul>
 <hr />
 <h2 id="languages">Languages</h2>
@@ -736,7 +872,7 @@ TLDI 2011, ACM</li>
 </table>
     </div>
     <div class="footer">
-      <p>Last updated: Januar 2026</p>
+      <p>Last updated: December 2026</p>
     </div>
   </div>
 </body>
